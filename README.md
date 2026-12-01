@@ -48,7 +48,7 @@ An end-to-end retail sales analysis project using MySQL and Power BI. The projec
 
 ## Project Files
 - `Superstore_Analysis.sql` – MySQL queries for database setup and business analysis.
-- `superstore_sales_analysis.pbix (1)` – Power BI dashboard file.
+- `superstore_sales_analysis.pbix` – Power BI dashboard file.
 - `Dashboard_screenshot.png` – Dashboard preview.
 
   
