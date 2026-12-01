@@ -53,7 +53,7 @@ An end-to-end retail sales analysis project using MySQL and Power BI. The projec
 
   
 ## Dashboard Preview
-![Dashboard Preview](dashboard_screenshot.png)
+![Dashboard Preview](Dashboard_screenshot.png)
 
 ## Key Learning Outcomes
 - Practical experience in SQL-based data analysis.
